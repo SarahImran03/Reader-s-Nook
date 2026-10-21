@@ -31,5 +31,6 @@ const path = require('path');
 app.use('/uploads', express.static(path.join(__dirname, 'uploads')));
 app.use('/api/upload', require('./routes/doc_uploads'));
 app.use('/api/notes', require('./routes/notes'));
+app.use('/api/audio', require('./routes/audio'));
 
 app.listen(PORT, () => console.log(`Server running on port ${PORT}`));
